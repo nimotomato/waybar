@@ -1,0 +1,44 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 39,
+
+  "modules-left": ["custom/system", "custom/separator", "hyprland/workspaces"],
+  "modules-center": ["clock"],
+  "modules-right": ["pulseaudio", "custom/separator", "network",  "custom/separator", "custom/power" ],
+
+  "custom/system": {
+    "exec": "~/.config/waybar/scripts/sysinfo.sh",
+    "interval": 2
+  },
+  "custom/separator": {
+    "format": "|",
+    "tooltip": false
+  },
+  "custom/power": {
+  "format": "⏻",
+  "tooltip": false,
+  "on-click": "/home/martin/.config/rofi/powermenu/type-1/powermenu.sh"
+},
+  "hyprland/workspaces": {
+  "all-outputs": false,
+  "active-only": false,
+  "format": "{name}",
+  "on-click": "activate"
+},
+"clock": {
+	"format": "{:%Y-%m-%d %H:%M:%S}"
+},
+  "pulseaudio": {
+    "format": "VOL {volume}%",
+    "format-muted": "MUTED"
+  },
+
+  "network": {
+    "format-wifi": " {essid} {ipaddr} | no VPN",
+    "format-ethernet": " {ipaddr} | no VPN",
+    "format-linked": " {ifname} {ipaddr} | VPN UP",
+  "tooltip-format": "Connected to {essid}\nSignal: {signalStrength}%\nIP: {ipaddr}"
+}
+}
+

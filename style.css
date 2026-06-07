@@ -1,0 +1,93 @@
+/* ===== GLOBAL BAR ===== */
+* {
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 11px; /* Decreased font size */
+  min-height: 0;
+}
+
+window#waybar {
+  background: #1e252b; /* Sleek, dark slate background */
+  border-bottom: 2px solid #2d3741; /* Subtle bottom border for definition */
+  color: #cfd8dc; /* Light slate text */
+}
+
+/* ===== MODULE BASE (SLEEK SLATE STYLE) ===== */
+#clock,
+#pulseaudio,
+#network,
+#tray,
+#custom-system,
+#workspaces {
+  background: transparent; /* Removed bubble background */
+  border: none; /* Removed pill borders */
+  border-radius: 0;
+  padding: 10px; /* Reduced vertical padding for lower height */
+  margin: 0; /* Removed aggressive margins to stop the "floating" effect */
+  color: #cfd8dc;
+}
+
+/* ===== WORKSPACE BUTTONS (FIX FOR SPACING) ===== */
+#workspaces button {
+  padding: 0 4px; /* Horizontal padding for readability, vertical 0 to keep the bar thin */
+  margin: 0; /* Kills the GTK default spacing */
+  background: transparent;
+  color: #cfd8dc;
+  border: none;
+  border-radius: 0;
+  box-shadow: none; /* Removes default GTK button shadows/borders */
+}
+
+#workspaces button:hover {
+  background: #2c353d; /* Subtle slate highlight on hover */
+  box-shadow: none;
+}
+
+#workspaces button.active {
+  color: #ffffff; /* Highlights the currently active workspace */
+  font-weight: bold;
+}
+
+/* ===== LEFT SYSTEM MODULE ===== */
+#custom-system {
+  color: #90a4ae;
+  padding: 0 8px; /* Slight horizontal padding so it doesn't touch the edge */
+}
+
+#custom-power {
+  padding-left: 15px;
+  padding-right: 15px;
+ }
+
+/* ===== CENTER CLOCK ===== */
+#clock {
+  color: #ffffff;
+  font-weight: bold;
+  padding: 0 8px;
+}
+
+/* ===== AUDIO ===== */
+#pulseaudio {
+  color: #b0bec5;
+  padding: 0 6px;
+}
+
+/* ===== NETWORK ===== */
+#network {
+  color: #b0bec5;
+  padding: 0 6px;
+}
+
+/* ===== TRAY ===== */
+#tray {
+  padding: 0 8px;
+}
+
+/* ===== HOVER EFFECT ===== */
+#clock:hover,
+#pulseaudio:hover,
+#network:hover,
+#custom-power:hover,
+#custom-system:hover {
+  background: #2c353d; /* Subtle slate highlight on hover */
+}
+
